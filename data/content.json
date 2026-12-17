@@ -1,0 +1,47 @@
+{
+"links":{"github":"https://github.com/HoussemLahmar","linkedin":"https://www.linkedin.com/in/houssem-eddine-lahmer-681864203/","email":"","cv":""},
+"projects":[
+{"name":"BeagleBone-Black-Real-Time-DC-Motor-Speed-Control","lang":"C","tags":["Embedded Linux","Real-time","Kernel module","PWM","ADC"],"fr":"Contrôle temps réel de la vitesse d'un moteur DC sur BeagleBone Black : Linux temps réel, composants noyau, mesures et commande PWM.","en":"Real-time DC motor speed control on BeagleBone Black: real-time Linux, kernel-level components, feedback measurement and PWM."},
+{"name":"Adaptive-Real-Time-Scheduler","lang":"C","tags":["RTOS","Scheduling","Embedded"],"fr":"Ordonnancement adaptatif de tâches temps réel pour systèmes embarqués : priorités et gestion des ressources.","en":"Adaptive real-time task scheduling for embedded systems: task priorities and resource management."},
+{"name":"Embedded-ML-Library","lang":"C++","tags":["TinyML","STM32","ESP32","Header-only"],"fr":"Bibliothèque ML légère (header-only) visant STM32 et ESP32, avec inférence et génération de code en perspective.","en":"Lightweight header-only ML library targeting STM32 and ESP32, with inference and code generation as goals."},
+{"name":"STM32_data_logger","lang":"C","tags":["STM32","ADC","UART","Python"],"fr":"Acquisition de capteurs analogiques sur STM32 et journalisation côté PC en Python.","en":"Analog sensor acquisition on STM32 with PC-side Python logging."},
+{"name":"PID-Controller-Simulator","lang":"Python","tags":["Control","PID","Simulation"],"fr":"Simulateur modulaire de systèmes de commande et de réglage PID.","en":"Modular simulator for control systems and PID tuning."},
+{"name":"ESP32-Notes","lang":"Docs","tags":["ESP32","IoT"],"fr":"Notes techniques et documentation sur l'écosystème ESP32.","en":"Technical notes and documentation for the ESP32 ecosystem."}
+],
+"skills":[
+{"fr":"C/C++ embarqué et firmware","en":"Embedded C/C++ & firmware","proof":["STM32_data_logger","Adaptive-Real-Time-Scheduler","Wattnow (FreeRTOS)"]},
+{"fr":"RTOS et temps réel","en":"RTOS & real-time","proof":["Adaptive-Real-Time-Scheduler","Wattnow (FreeRTOS)"]},
+{"fr":"Linux embarqué","en":"Embedded Linux","proof":["BeagleBone-Black-Real-Time-DC-Motor-Speed-Control","PFE ACTIA (STM32MP157F-DK2)"]},
+{"fr":"Edge AI / TinyML","en":"Edge AI / TinyML","proof":["Embedded-ML-Library","PFE ACTIA (CNN 1D)"]},
+{"fr":"Traitement du signal, maintenance prédictive","en":"Signal processing, predictive maintenance","proof":["PFE ACTIA","DbSense"]},
+{"fr":"IoT / IIoT","en":"IoT / IIoT","proof":["C4I Tunisie (Azure IoT)","DbSense","ESP32-Notes"]},
+{"fr":"Commande et simulation","en":"Control & simulation","proof":["PID-Controller-Simulator"]},
+{"fr":"FPGA, VHDL, conception numérique","en":"FPGA, VHDL, digital design","proof":["Option SMART ENIT","Sujet de thèse / Doctoral topic"]}
+],
+"experience":[
+{"p":"2026 – 2029","o":"LARA, ENIT","fr":["Recherche doctorale","Accélérateurs FPGA économes en énergie pour Transformers quantifiés dans les dispositifs médicaux embarqués."],"en":["Doctoral research","Energy-efficient FPGA accelerators for quantized Transformers in edge medical devices."]},
+{"p":"02 – 08/2026","o":"ACTIA Engineering Services","fr":["PFE : Embedded AI & IIoT","Maintenance prédictive de moteurs PMSM : courants triphasés et vibrations, détection et sévérité des défauts ITSC, CNN 1D, évaluation sur STM32MP157F-DK2."],"en":["Final-year project: Embedded AI & IIoT","Predictive maintenance of PMSM motors: three-phase currents and vibration, ITSC fault detection and severity, 1D CNN, evaluation on STM32MP157F-DK2."]},
+{"p":"06 – 07/2025","o":"LARA, ENIT","fr":["Stage de recherche","Robotique et vision."],"en":["Research internship","Robotics and vision."]},
+{"p":"2025 →","o":"Z Training","fr":["Formateur","C/C++, Python, systèmes embarqués, RTOS, LaTeX, Git."],"en":["Trainer","C/C++, Python, embedded systems, RTOS, LaTeX, Git."]},
+{"p":"2024 →","o":"DbSense","fr":["Stage IoT","Maintenance prédictive acoustique."],"en":["IoT internship","Acoustic predictive maintenance."]},
+{"p":"07 – 08/2024","o":"C4I Tunisie","fr":["Stage IoT","Déploiement d'un laboratoire Azure IoT."],"en":["IoT internship","Azure IoT lab deployment."]},
+{"p":"02 – 04/2024","o":"Wattnow","fr":["Stage firmware","Gestionnaire d'erreurs sous FreeRTOS."],"en":["Firmware internship","Error handler on FreeRTOS."]},
+{"p":"07/2023","o":"SAFRAN Tunisie","fr":["Stage industriel","Maintenance (GMAO)."],"en":["Industrial internship","Maintenance (CMMS)."]}
+],
+"education":[
+{"fr":["Diplôme d'ingénieur en génie électrique, option SMART","ENIT · Systèmes Microélectroniques Avancés Reconfigurables Temps Réel"],"en":["Engineering degree in Electrical Engineering, SMART option","ENIT · Reconfigurable Real-Time Advanced Microelectronic Systems"]},
+{"fr":["Mastère de recherche en Signaux, Systèmes et Données (SSD)","ENIT"],"en":["Research Master's in Signals, Systems and Data (SSD)","ENIT"]}
+],
+"leadership":[
+{"p":"2024 – 2026","fr":["Représentant des étudiants, Conseil Scientifique et Comité Qualité","ENIT : interface avec la direction, évaluation de la vie universitaire et des plans d'étude."],"en":["Student representative, Scientific Council and Quality Committee","ENIT: liaison with management, review of campus life and curricula."]},
+{"p":"2023 →","fr":["Président, Club Génie Électrique ENIT","Relance du club, ateliers pratiques STM32, IoT et Arduino."],"en":["President, ENIT Electrical Engineering Club","Relaunched the club; hands-on STM32, IoT and Arduino workshops."]},
+{"p":"2023 – 2024","fr":["Responsable base de données, IAESTE Tunisie","Gestion des stages internationaux modernisée, temps de traitement des candidatures réduit de 30 %."],"en":["Database manager, IAESTE Tunisia","Modernized international internship management; application processing time cut by 30%."]},
+{"p":"2022 →","fr":["Croissant-Rouge tunisien","Formateur en gestion de crises ; responsable santé/secourisme (plus de 150 volontaires formés aux premiers secours)."],"en":["Tunisian Red Crescent","Crisis-management trainer; health/first-aid lead (150+ volunteers trained)."]}
+],
+"certs":[
+["Embedded Systems Architecture · Coursera","12/2023"],["Machine Learning Fundamentals · DataCamp","11/2023"],["Computer Hardware Architecture · Cisco","01/2024"],["Machine Learning Specialization · Coursera","07/2024"],["IEEEXtreme 14.0 · IEEE","10/2020"]
+],
+"ui":{
+"fr":{"nav":["À propos","Compétences","Projets","Expérience","Formation","Recherche","Leadership","Contact"],"role":"Ingénieur en génie électrique · Systèmes embarqués, FPGA, Edge AI","lead":"Je conçois des systèmes embarqués qui exécutent l'IA sous contraintes de latence, de mémoire et d'énergie.","about":"À propos","aboutT":"Ingénieur diplômé de l'ENIT (option SMART) et titulaire d'un mastère de recherche SSD, je travaille entre firmware, temps réel, traitement du signal et apprentissage automatique embarqué. Mon doctorat porte sur l'accélération FPGA de Transformers quantifiés pour des dispositifs médicaux embarqués. Je recherche des postes en firmware, logiciel embarqué, FPGA et Edge AI, ainsi que des collaborations de recherche.","skills":"Compétences et preuves","proj":"Projets GitHub","projNote":"Descriptions tirées des dépôts publics ; résultats chiffrés à ajouter quand ils sont documentés.","exp":"Expérience et recherche","edu":"Formation","res":"Recherche doctorale","resT":"Thème : accélérateurs FPGA économes en énergie pour Transformers quantifiés dans les dispositifs médicaux embarqués. Axes : quantification des Transformers, accélération matérielle, optimisation énergétique, contraintes de latence, de mémoire et de consommation. Aucune publication ni résultat n'est annoncé à ce stade.","lead2":"Leadership et engagement","cert":"Certifications","contact":"Contact","cvBtn":"Télécharger le CV","ghBtn":"Voir GitHub","open":"Dépôt GitHub","proof":"Preuves","foot":"Site statique, mis à jour via data/content.json."},
+"en":{"nav":["About","Skills","Projects","Experience","Education","Research","Leadership","Contact"],"role":"Electrical Engineer · Embedded Systems, FPGA, Edge AI","lead":"I design embedded systems that run AI under latency, memory and energy constraints.","about":"About","aboutT":"I graduated from ENIT (SMART option) and hold a research Master's in Signals, Systems and Data. My work sits between firmware, real-time systems, signal processing and embedded machine learning. My doctoral research targets FPGA acceleration of quantized Transformers for edge medical devices. I am looking for roles in firmware, embedded software, FPGA and Edge AI, and for research collaborations.","skills":"Skills and evidence","proj":"GitHub projects","projNote":"Descriptions come from public repositories; measured results will be added once documented.","exp":"Experience and research","edu":"Education","res":"Doctoral research","resT":"Topic: energy-efficient FPGA accelerators for quantized Transformers in edge medical devices. Focus: Transformer quantization, hardware acceleration, energy optimization, latency, memory and power constraints. No publication or result is claimed at this stage.","lead2":"Leadership and volunteering","cert":"Certifications","contact":"Contact","cvBtn":"Download CV","ghBtn":"View GitHub","open":"GitHub repository","proof":"Evidence","foot":"Static site, updated through data/content.json."}
+}}
