@@ -30,3 +30,8 @@ details.card[open]{border-color:var(--ac)}details.card p{margin:.8rem 0 .5rem;fo
 footer{max-width:62rem;margin:0 auto;padding:2rem clamp(1rem,4vw,3rem);color:var(--mu);font-size:.85rem;border-top:1px solid var(--line)}
 @media(max-width:700px){.hero{grid-template-columns:1fr}.hero img{max-width:11rem;order:-1}.row{grid-template-columns:1fr;gap:.2rem}#nav{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.feat{background:var(--bg2);border:1px solid var(--ac);border-radius:var(--r);padding:1.4rem;margin:1.5rem 0 2rem}
+.feat ul,#research ul{padding-left:1.2rem;margin:.6rem 0 1rem}.feat li,#research li{margin:.35rem 0;font-size:.95rem}
+.tbl{border-collapse:collapse;width:100%;max-width:40rem}.tbl td{padding:.5rem .6rem;border-bottom:1px solid var(--line);font-size:.93rem}
+.cp{background:none;border:1px solid var(--line);color:var(--mu);border-radius:var(--r);padding:.1rem .5rem;font-size:.75rem;cursor:pointer;margin-left:.5rem}
+.row .tags{margin-top:0}
